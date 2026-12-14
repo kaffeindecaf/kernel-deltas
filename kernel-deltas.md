@@ -19,5 +19,7 @@ Latest entries across all watched boards. Full reports:
 | 2026-10-26T18:33:12Z | t8110 | 27.2 | 24B119 | 13432.42.3~28 | 42 | 30 | 0 | NO |
 | 2026-11-09T18:27:15Z | t8110 | 27.2.1 | 24B156 | 13432.42.3~28 | 72 | 0 | 0 | YES |
 | 2026-11-09T18:27:52Z | t8030 | 27.2.1 | 24B156 | 13432.42.3~28 | 72 | 0 | 0 | YES |
+| 2026-12-14T18:21:00Z | t8110 | 27.3 | 24C69 | 13432.62.1~10 | 43 | 29 | 0 | NO |
+| 2026-12-14T18:21:01Z | t8030 | 27.3 | 24C69 | 13432.62.1~10 | 43 | 29 | 0 | NO |
 
 _same = struct/constant offsets identical to previous build · changed = symbol addresses shifted · degraded = item went resolved→UNRESOLVED_
