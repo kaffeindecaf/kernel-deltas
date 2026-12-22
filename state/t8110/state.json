@@ -1,16 +1,16 @@
 {
   "board": "t8110",
   "last": {
-    "version": "27.3",
-    "buildid": "24C69",
-    "date": "2026-12-14T18:21:00Z",
+    "version": "27.3.1",
+    "buildid": "24C101",
+    "date": "2026-12-21T18:50:49Z",
     "signed": true,
-    "dump": ".kcwatch/t8110/27.3-24C69.txt",
+    "dump": ".kcwatch/t8110/27.3.1-24C101.txt",
     "xnu": "13432.62.1~10",
-    "identical": 43,
-    "changed": 29,
+    "identical": 72,
+    "changed": 0,
     "degraded": 0,
-    "verdict": "NO: offsets.m block '>= 26.0' does NOT cover 27.3: struct/constant items moved (kernelStruct.proc.p_name)"
+    "verdict": "YES: offsets.m block '>= 26.0' applies to 27.3.1 (all struct/constant offsets identical to previous build)"
   },
   "history": [
     {
@@ -104,6 +104,18 @@
       "changed": 29,
       "degraded": 0,
       "verdict": "NO: offsets.m block '>= 26.0' does NOT cover 27.3: struct/constant items moved (kernelStruct.proc.p_name)"
+    },
+    {
+      "version": "27.3.1",
+      "buildid": "24C101",
+      "date": "2026-12-21T18:50:49Z",
+      "signed": true,
+      "dump": ".kcwatch/t8110/27.3.1-24C101.txt",
+      "xnu": "13432.62.1~10",
+      "identical": 72,
+      "changed": 0,
+      "degraded": 0,
+      "verdict": "YES: offsets.m block '>= 26.0' applies to 27.3.1 (all struct/constant offsets identical to previous build)"
     }
   ]
 }
